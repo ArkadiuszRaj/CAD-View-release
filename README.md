@@ -102,9 +102,10 @@ complex linetypes.
 
 Copyright © 2026 Arkadiusz Raj (hijax_pl).
 
-GPL-3.0 (`LICENSE`): LibreDWG, libredwg-web and dxf-json, built into the client, are GPL-3.0;
+GPL-3.0 ([LICENSE](LICENSE)): LibreDWG, libredwg-web and dxf-json, built into the client, are GPL-3.0;
 jsPDF is MIT.
 DejaVu Sans is under the Bitstream Vera / DejaVu licence.
+The components of other authors in a package, with their licences: THIRD-PARTY-NOTICES.txt beside LICENSE.
 
 The packages hold LibreDWG and dxf-json (GPL-3.0): the corresponding source of the whole program is given on request to the author (https://github.com/ArkadiuszRaj) — the licences of these libraries ask for it.
 
