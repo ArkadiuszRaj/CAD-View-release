@@ -21,7 +21,7 @@ The packages are on the [latest release](https://github.com/ArkadiuszRaj/CAD-Vie
 | Windows, portable | `cad-viewer-<version>-win64.zip` | unzip anywhere, run `cad-viewer.exe` |
 | Debian, Ubuntu | `cad-viewer_<version>_amd64.deb` | `sudo apt install ./cad-viewer_<version>_amd64.deb`; the menu entry, `cad-viewer` on the command line |
 | any Linux | `cad-viewer-<version>-x86_64.AppImage` | `chmod +x` and run it |
-| macOS (Apple silicon) | `cad-viewer-<version>-macos-arm64.tar.gz` | `tar xzf …`, then `./install.sh` in its folder (`--user`: without the password) |
+| macOS (Apple silicon) | `cad-viewer-<version>-macos-arm64.zip` | CAD View.app: drag it into Applications; not signed by Apple, so the first time System Settings › Privacy & Security › Open Anyway. For the Terminal: `…-macos-arm64.tar.gz` with `./install.sh` |
 
 The manual as PDF:
 [CAD-View-manual.pdf](https://github.com/ArkadiuszRaj/CAD-View-release/releases/latest/download/CAD-View-manual.pdf),
